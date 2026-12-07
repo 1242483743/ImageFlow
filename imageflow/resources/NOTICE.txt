@@ -1,0 +1,27 @@
+ImageFlow local foreground segmentation
+
+BiRefNet-lite by Zheng Peng and contributors.
+Upstream: https://github.com/ZhengPeng7/BiRefNet
+Model: https://huggingface.co/ZhengPeng7/BiRefNet_lite
+The 512px ONNX export is by Studio Ludens, with memory-reducing operator changes
+by h143N. The MIT license is included in BiRefNet-LICENSE.txt.
+ONNX asset: https://huggingface.co/h143N/birefnet-lite-512-chunked
+SHA-256: 0fc1e8fb634e1f1bd77f24937e8007a5bce1c2a02dc3041638dc30c7e2ab18a0
+
+PP-OCRv4 text detection ONNX by PaddleOCR and the RapidOCR conversion project.
+https://github.com/RapidAI/RapidOCR/blob/main/python/MODEL_LICENSES.md
+Apache 2.0 notice: PP-OCR-LICENSE.txt
+SHA-256: d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9
+
+PP-HumanSeg and MediaPipe palm detection ONNX assets from OpenCV Zoo.
+https://github.com/opencv/opencv_zoo/tree/main/models/human_segmentation_pphumanseg
+https://github.com/opencv/opencv_zoo/tree/main/models/palm_detection_mediapipe
+Apache 2.0 notices: PPHumanSeg-LICENSE.txt and Palm-LICENSE.txt
+PP-HumanSeg SHA-256: 552d8a984054e59b5d773d24b9b12022b22046ceb2bbc4c9aaeaceb36a9ddf24
+Palm detection SHA-256: 78ff51c38496b7fc8b8ebdb6cc8c1abb02fa6c38427c6848254cdaba57fcce7c
+
+UI glyphs come from Lucide 0.468.0. Its notices are included in icons/LICENSE.txt.
+https://lucide.dev/
+
+ONNX Runtime is distributed under the MIT license.
+https://github.com/microsoft/onnxruntime/blob/main/LICENSE
